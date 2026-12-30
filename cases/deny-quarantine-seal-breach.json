@@ -1,0 +1,27 @@
+{
+  "caseId": "deny-quarantine-seal-breach",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 3,
+  "lots": [
+    {
+      "lotNumber": "LOT-D40001",
+      "udiDi": "UDI-10000401",
+      "deviceRiskClass": "II",
+      "implantRegistryId": "",
+      "serialTraceable": false,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": false,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-504",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 5
+    }
+  ],
+  "expectedVerdict": "DENY_QUARANTINE_LOCK_ACTIVE"
+}

@@ -1,0 +1,27 @@
+{
+  "caseId": "deny-class-i-recall-override-blocked",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 2,
+  "lots": [
+    {
+      "lotNumber": "LOT-B20001",
+      "udiDi": "UDI-10000201",
+      "deviceRiskClass": "III",
+      "implantRegistryId": "REG-900201",
+      "serialTraceable": true,
+      "recallClass": "CLASS_I",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": true,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-502",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 7
+    }
+  ],
+  "expectedVerdict": "DENY_CLASS_I_RECALL_QUARANTINE"
+}

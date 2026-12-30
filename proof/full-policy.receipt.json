@@ -1,0 +1,172 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+    "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_21752701223e4a9192660841",
+    "createdAt": "2026-12-30T09:46:15.905Z",
+    "imageId": "medical-device-fda-recall-lot",
+    "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+    "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+    "query": "medical device fda recall lot policy rule",
+    "match": "all",
+    "hitCount": 5,
+    "durationMs": 22,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "medical",
+              "phrase": false
+            },
+            {
+              "text": "device",
+              "phrase": false
+            },
+            {
+              "text": "fda",
+              "phrase": false
+            },
+            {
+              "text": "recall",
+              "phrase": false
+            },
+            {
+              "text": "lot",
+              "phrase": false
+            },
+            {
+              "text": "policy",
+              "phrase": false
+            },
+            {
+              "text": "rule",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-6b2c218cd259d5213ffd46622197c6c6e003fefc7e79b3d5e8e93b63031cb21e",
+      "hits": [
+        {
+          "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-3f339671909f4bb762f5bec4c3332aa767189e7fb33c2b4d467a9cc47525677c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-f615a11b5fc584073bcc60649dfb5be6c435beb0ae8556fce54bf57b121e5285",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-82f69408f8bdfc7fea333237ab2bad8ec1a58abd26197d01b5c724341447ce7e",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-dda517555712fa3f4943b7f7028a58841d63956b14b761a33874ec04be63a048"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-6b2c218cd259d5213ffd46622197c6c6e003fefc7e79b3d5e8e93b63031cb21e",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-3f339671909f4bb762f5bec4c3332aa767189e7fb33c2b4d467a9cc47525677c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-f615a11b5fc584073bcc60649dfb5be6c435beb0ae8556fce54bf57b121e5285",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-82f69408f8bdfc7fea333237ab2bad8ec1a58abd26197d01b5c724341447ce7e",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-0150384a3cad20bd3dba18b226d9a7a66dfb4d56fc3e26e4e67f694a9e81bae7"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+        "start": 0,
+        "end": 1404
+      },
+      {
+        "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+        "start": 0,
+        "end": 1234
+      },
+      {
+        "objectId": "sha256-3f339671909f4bb762f5bec4c3332aa767189e7fb33c2b4d467a9cc47525677c",
+        "start": 0,
+        "end": 1260
+      },
+      {
+        "objectId": "sha256-f615a11b5fc584073bcc60649dfb5be6c435beb0ae8556fce54bf57b121e5285",
+        "start": 0,
+        "end": 787
+      },
+      {
+        "objectId": "sha256-82f69408f8bdfc7fea333237ab2bad8ec1a58abd26197d01b5c724341447ce7e",
+        "start": 0,
+        "end": 876
+      }
+    ]
+  }
+}

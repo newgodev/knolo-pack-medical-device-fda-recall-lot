@@ -1,0 +1,133 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+    "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a6d720afd840432cbca8655c",
+    "createdAt": "2026-12-30T09:46:15.972Z",
+    "imageId": "medical-device-fda-recall-lot",
+    "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+    "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+    "query": "medical device fda recall lot policy rule",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "medical",
+              "phrase": false
+            },
+            {
+              "text": "device",
+              "phrase": false
+            },
+            {
+              "text": "fda",
+              "phrase": false
+            },
+            {
+              "text": "recall",
+              "phrase": false
+            },
+            {
+              "text": "lot",
+              "phrase": false
+            },
+            {
+              "text": "policy",
+              "phrase": false
+            },
+            {
+              "text": "rule",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-0e527f0da3bb514270d70ce46f20c62209628f55c17b043ebea76973f512ec53",
+      "hits": [
+        {
+          "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-3ceeb8cc24a633371aa83977a957d4f64a74f983e037607a6d9dcf520c816fd3"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-0e527f0da3bb514270d70ce46f20c62209628f55c17b043ebea76973f512ec53",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-a1670730c45a8c7e1dc464d459dc86354e3d3ebf7073ae9d9c49a4aaf760b162"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-3ce05e3c33fa39a37c59a4444628ed6e52a4fa6ea0173445a6ae00f5045dbbf5",
+        "start": 0,
+        "end": 1404
+      },
+      {
+        "objectId": "sha256-4e2fed74ae4e6ce5648d48e137732b6d9855a2330145044cced8d7a3a2c9f0f0",
+        "start": 0,
+        "end": 1234
+      }
+    ]
+  }
+}

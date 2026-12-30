@@ -1,0 +1,27 @@
+{
+  "caseId": "approved-sterile-implant-lot-release",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 4,
+  "lots": [
+    {
+      "lotNumber": "LOT-A10001",
+      "udiDi": "UDI-10000101",
+      "deviceRiskClass": "III",
+      "implantRegistryId": "REG-900101",
+      "serialTraceable": true,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-501",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 14
+    }
+  ],
+  "expectedVerdict": "APPROVE_LOT_RELEASE"
+}

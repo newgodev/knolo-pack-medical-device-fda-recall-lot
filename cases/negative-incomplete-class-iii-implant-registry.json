@@ -1,0 +1,27 @@
+{
+  "caseId": "negative-incomplete-class-iii-implant-registry",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 3,
+  "lots": [
+    {
+      "lotNumber": "LOT-G70001",
+      "udiDi": "UDI-10000701",
+      "deviceRiskClass": "III",
+      "implantRegistryId": "",
+      "serialTraceable": true,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-507",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 4
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_INCOMPLETE_IMPLANT_REGISTRY"
+}

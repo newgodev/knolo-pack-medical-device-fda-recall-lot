@@ -1,0 +1,46 @@
+{
+  "caseId": "negative-ambiguous-duplicate-lot-record",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 3,
+  "lots": [
+    {
+      "lotNumber": "LOT-H80001",
+      "udiDi": "UDI-10000801",
+      "deviceRiskClass": "II",
+      "implantRegistryId": "",
+      "serialTraceable": false,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-508",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 4
+    },
+    {
+      "lotNumber": "LOT-H80001",
+      "udiDi": "UDI-10000801",
+      "deviceRiskClass": "II",
+      "implantRegistryId": "",
+      "serialTraceable": false,
+      "recallClass": "CLASS_II",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-508",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 4
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_AMBIGUOUS_LOT_RECORD"
+}

@@ -1,0 +1,27 @@
+{
+  "caseId": "deny-sterilizer-biological-indicator-fail",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 3,
+  "lots": [
+    {
+      "lotNumber": "LOT-E50001",
+      "udiDi": "UDI-10000501",
+      "deviceRiskClass": "II",
+      "implantRegistryId": "",
+      "serialTraceable": false,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-505",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": false,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 4
+    }
+  ],
+  "expectedVerdict": "DENY_STERILIZER_CYCLE_FAILED"
+}

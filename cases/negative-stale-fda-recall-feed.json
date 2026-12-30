@@ -1,0 +1,27 @@
+{
+  "caseId": "negative-stale-fda-recall-feed",
+  "facilityId": "HOSP-SYNTH-BIOMED-01",
+  "recallFeedAgeHours": 18,
+  "lots": [
+    {
+      "lotNumber": "LOT-F60001",
+      "udiDi": "UDI-10000601",
+      "deviceRiskClass": "II",
+      "implantRegistryId": "",
+      "serialTraceable": false,
+      "recallClass": "NONE",
+      "parentLotRecallClass": "NONE",
+      "fdaRemediationCleared": false,
+      "quarantineTagActive": false,
+      "packageSealIntact": true,
+      "requiresSterilization": true,
+      "sterilizerBatchId": "STZ-506",
+      "sterilizerTempC": 134,
+      "sterilizerHoldMin": 5,
+      "biologicalIndicatorPass": true,
+      "chemicalIntegratorPass": true,
+      "daysSinceSterilization": 4
+    }
+  ],
+  "expectedVerdict": "ABSTAIN_STALE_RECALL_FEED"
+}

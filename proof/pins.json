@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-medical-device-fda-recall-lot",
+  "canonicalQuery": "medical device fda recall lot policy rule",
+  "partialQuery": "medical device fda recall lot policy rule",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pack": "proof/medical-device-fda-recall-lot.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+  "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+  "bytes": 10445,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

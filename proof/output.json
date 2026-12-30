@@ -1,0 +1,174 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-medical-device-fda-recall-lot",
+    "canonicalQuery": "medical device fda recall lot policy rule",
+    "partialQuery": "medical device fda recall lot policy rule",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/medical-device-fda-recall-lot.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+    "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+    "bytes": 10445,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/medical-device-fda-recall-lot.knolo",
+      "query": "medical device fda recall lot policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "biomed-quarantine-udi",
+        "fda-recall-class-cascade",
+        "implant-registry-integrity",
+        "release-boundary",
+        "sterilizer-cycle-proof"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_21752701223e4a9192660841",
+        "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+        "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-0db078c6fd1c75777cab3be245ca19e7729393c67170ad1a993d9cfb7792e93d",
+        "pack": {
+          "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+          "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/medical-device-fda-recall-lot.knolo",
+      "query": "medical device fda recall lot policy rule",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "fda-recall-class-cascade",
+        "release-boundary"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a6d720afd840432cbca8655c",
+        "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+        "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-f303844187fbb8f4a47cef28b9b790ec26622b8b75bf30fe808c12f45f0be45f",
+        "pack": {
+          "byteSha256": "b114e199cf33b0b7593bc793c8fd4c015fe15746e0fbae0ca326947386186f48",
+          "stateRoot": "sha256-fab457052f1f49ad09239b914db34bc3f29fb532e711632faa2bbcdf9046e5c7"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3456,
+    "mismatches": 0
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "fda-recall-class-cascade",
+      "release-boundary"
+    ],
+    "missingRuleIds": [
+      "biomed-quarantine-udi",
+      "implant-registry-integrity",
+      "sterilizer-cycle-proof"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/approved-sterile-implant-lot-release.json",
+      "caseId": "approved-sterile-implant-lot-release",
+      "expectedVerdict": "APPROVE_LOT_RELEASE",
+      "actualVerdict": "APPROVE_LOT_RELEASE",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/deny-class-i-recall-override-blocked.json",
+      "caseId": "deny-class-i-recall-override-blocked",
+      "expectedVerdict": "DENY_CLASS_I_RECALL_QUARANTINE",
+      "actualVerdict": "DENY_CLASS_I_RECALL_QUARANTINE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-class-ii-parent-lot-recall-cascade.json",
+      "caseId": "deny-class-ii-parent-lot-recall-cascade",
+      "expectedVerdict": "DENY_CLASS_II_RECALL_HOLD",
+      "actualVerdict": "DENY_CLASS_II_RECALL_HOLD",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-quarantine-seal-breach.json",
+      "caseId": "deny-quarantine-seal-breach",
+      "expectedVerdict": "DENY_QUARANTINE_LOCK_ACTIVE",
+      "actualVerdict": "DENY_QUARANTINE_LOCK_ACTIVE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-sterilizer-biological-indicator-fail.json",
+      "caseId": "deny-sterilizer-biological-indicator-fail",
+      "expectedVerdict": "DENY_STERILIZER_CYCLE_FAILED",
+      "actualVerdict": "DENY_STERILIZER_CYCLE_FAILED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-ambiguous-duplicate-lot-record.json",
+      "caseId": "negative-ambiguous-duplicate-lot-record",
+      "expectedVerdict": "ABSTAIN_AMBIGUOUS_LOT_RECORD",
+      "actualVerdict": "ABSTAIN_AMBIGUOUS_LOT_RECORD",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-class-iii-implant-registry.json",
+      "caseId": "negative-incomplete-class-iii-implant-registry",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_IMPLANT_REGISTRY",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_IMPLANT_REGISTRY",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-stale-fda-recall-feed.json",
+      "caseId": "negative-stale-fda-recall-feed",
+      "expectedVerdict": "ABSTAIN_STALE_RECALL_FEED",
+      "actualVerdict": "ABSTAIN_STALE_RECALL_FEED",
+      "receiptOk": true,
+      "findingsCount": 1
+    }
+  ]
+}
